@@ -1,0 +1,9 @@
+*.db
+tests/tmp_db/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+.pytest_cache
