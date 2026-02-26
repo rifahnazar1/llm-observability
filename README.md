@@ -197,10 +197,3 @@ llm-observability/
 
 ---
 
-## CV one-liner
-
-*"LLM Observability: ingest API, auto cost estimation, dashboard with trends and projections, optional API key auth, Python SDK, and pytest."*
-
----
-
-*Built with Python, FastAPI, Streamlit, and SQLite.*
